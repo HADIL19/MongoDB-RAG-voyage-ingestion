@@ -1,0 +1,14 @@
+# Credentials and Secrets
+.env
+key_param.py
+
+# Python Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# OS Files
+.DS_Store
